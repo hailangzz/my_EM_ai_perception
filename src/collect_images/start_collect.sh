@@ -1,0 +1,2 @@
+source install/setup.bash
+roslaunch collect_images collect_images.launch

@@ -1,0 +1,4 @@
+int32 is_new_obj
+---
+int32 detect_suitable_obj
+int32 arrive_suitable_obj

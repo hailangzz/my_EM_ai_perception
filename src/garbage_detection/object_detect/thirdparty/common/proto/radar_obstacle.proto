@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package RadarObstacle;
+
+message Object {
+
+  message Pose3D {
+    double x = 1;        // unit: meter
+    double y = 2;        // unit: meter
+    double z = 3;        // unit: meter
+    double heading = 4;  // in vehicle coordinate, unit: radian
+  }
+
+  message Velocity3D {
+    double vel_x = 1;  // unit: meter/s
+    double vel_y = 2;  // unit: meter/s
+    double vel_z = 3;  // unit: meter/s
+  }
+
+  int32 sensor_id = 1;
+  int32 obj_id = 2;
+  double timestamp = 3;
+  int64 linux_time = 4;
+  Pose3D pose = 5;
+  Velocity3D velocity = 6;  // obstacle velocity
+  double power = 7;
+  double confidence = 8;
+}
+
+message RadarObs {
+  repeated Object objs = 2;
+}

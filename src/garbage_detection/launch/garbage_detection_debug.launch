@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <env name="ROSCONSOLE_CONFIG_FILE" value="$(find garbage_detection)/config/roslog.config"/>
+    <node name="garbage_detection" pkg="garbage_detection" type="garbage_detection" output="screen" launch-prefix="gdb -ex run --args">
+        <rosparam file="$(find garbage_detection)/config/ai_tf_config.yaml" command="load"/>
+    </node>
+</launch>

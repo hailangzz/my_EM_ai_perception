@@ -1,0 +1,21 @@
+module_name AiPerception 10           # module_name 模块名字 频率
+0 fatal No_rga_permission             # 权限问题
+
+32 error Rgb_image_is_not_subscribed   # rgb图像订阅
+33 error Point_cloud_is_not_subscribed # 深度点云订阅
+34 error Robot_pose_is_not_subscribed # 机器人位置订阅
+35 error Model_loading_failed         # 模型加载
+36 error Query_static_tf_failed       # 查询静态tf
+37 error Compute_category_deinit_failed # 策略函数初始化
+	
+64 warn Robot_pose_jump               # 机器人位置跳变
+65 warn AI_frame_rate_is_abnormal     # AI帧率异常
+	
+96 info Patrol_task_start             # 巡检任务开始
+97 info Patrol_task_is_in_progress    # 巡检任务进行中
+98 info Patrol_task_was_canceled      # 巡检任务取消
+99 info Patrol_task_finish            # 巡检任务结束
+100 info No_garbage_detected           # 未检测到任何垃圾
+101 info Detected_cleanable_garbage    # 检测到可清扫垃圾
+102 info Detected_noncleanable_garbage # 检测到不可清扫垃圾
+103 info Detected_Liquid_garbage       #  检测到液体扫垃圾

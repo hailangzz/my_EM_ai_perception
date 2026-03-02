@@ -1,0 +1,17 @@
+int32 CLEAN_TYPE_STANDBY      = 0       # 巡逻清洁
+int32 CLEAN_TYPE_WASH_FLOOR   = 1       # 洗地
+int32 CLEAN_TYPE_SCRUB_FLOOR  = 2       # 扫地
+int32 CLEAN_TYPE_MOP_FLOOR    = 3       # 拖地
+int32 CLEAN_TYPE_SUCK_DUST    = 4       # 吸尘
+int32 CLEAN_TYPE_DUST_CRUSH   = 5       # 推尘
+int32 CLEAN_TYPE_MANUAL_CLEAN = 6       # 室外清洁
+int32 CLEAN_TYPE_STOP_CLEAN   = 7       # 取消清洁
+
+int32 clean_type                        # 清洁类型
+bool ai_convert                         # 是否开启AI转换功能
+---
+bool detection_success
+---
+int32 frame_id                          # 帧号
+bool have_object                        # 是否有目标
+AIObject[] objects                      # AI 检测目标

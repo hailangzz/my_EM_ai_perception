@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <node name="garbage_detection" pkg="garbage_detection" type="garbage_detection" respawn="true" output="screen">
+        <rosparam file="$(find garbage_detection)/config/ai_tf_config.yaml" command="load"/>
+    </node>
+</launch>

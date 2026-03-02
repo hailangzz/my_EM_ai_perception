@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <rosparam file="$(find collect_images)/config/config.yaml" command="load"/>
+    <node name="collect_images" pkg="collect_images" type="collect_images" output="screen">
+    <param name="use_sim_time" value="false" />
+    </node>
+</launch>

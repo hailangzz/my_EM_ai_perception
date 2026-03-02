@@ -1,0 +1,10 @@
+# save main path
+save_main_path: "/media/ssd"
+
+# open badai_camera01
+open_badai_camera01: false
+badai_camera01_topic: "/camera_01/rgb/image_raw"
+
+# open shunyu_camera01
+open_shunyu_camera01: false
+shunyu_camera01_topic: "/device_0/color/image_raw"

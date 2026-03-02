@@ -1,0 +1,6 @@
+# Open Debug Image
+OpenDebugImage: false 
+
+# detection model path
+ModelPath: "model/RK3588/Yolov8n_20240520_cart_trunk_2C.rknn"
+

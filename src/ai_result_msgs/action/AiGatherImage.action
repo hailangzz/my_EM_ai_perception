@@ -1,0 +1,16 @@
+int32 NOPROCESS    = 0      # 不处理
+int32 DABAI_FRONT  = 1      # 大白下视
+int32 DABAI_BELOW  = 2      # 大白前视
+int32 DABAI_LEFT   = 3      # 大白左视
+int32 DABAI_RIGHT  = 4      # 大白右视 
+int32 SHUNYU_FRONT = 5      # 舜宇前视 
+int32 SHUNYU_AFTER = 6      # 舜宇后视
+
+int32 gather_type           # 采集类型
+int32 gather_frequency      # 采集频率
+---
+bool gather_success
+---
+int32 gather_num            # 采集次数
+int32 valid_num             # 有效数量
+bool  robot_move            # 运动状态

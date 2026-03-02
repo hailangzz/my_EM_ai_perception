@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package Obstacle;
+
+message Polygon {
+  message Point2D {
+    float x = 1;
+    float y = 2;
+  }
+
+  // 0: UNKNOWN 1:PEDESTRIAN 2:VEHICLE
+  int32 type = 1;
+
+  repeated Point2D points = 2;
+}
+
+message Object {
+  // the type id of detected object, for autonomous driving usage, we only take care of below types:
+  // 1:person, 2:bicycle, 3:car, 4:motorcycle, 6:bus, 8:truck
+  int32 type = 1;
+  // sorting the depths from near to far
+  int32 depth_id = 2;
+  // object depth
+  double obj_depth = 3;
+  // the horizontal position of the left and right object boundary
+  // in a world-coordinates of which the origin is the left camera
+  double obj_leftmost = 4;
+  double obj_rightmost = 5;
+  double obj_width = 6;
+  double vel_x = 7;
+  double vel_y = 8;
+}
+
+message PerceptionObs {
+  double timestamp = 1;
+
+  repeated Object objs = 2;
+  // Convex Hull of obstacles from stereo disparity.
+  repeated Polygon hulls = 3;
+
+  enum PerceptionStatus {
+    WORKING = 0;
+    IMAGE_ERROR = -2;
+    CONNECTION_ERROR = -3;
+    UNRESPONSE_ERROR = -4;
+    UNKNOWN_ERROR = -6;
+  }
+  PerceptionStatus status = 4;
+  // 0: data thread, 1: status thread
+  int32 package_type = 5;
+}

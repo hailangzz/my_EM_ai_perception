@@ -1,0 +1,61 @@
+############### Pose Transition Parameters ############################
+x_pixel_shift: 10
+y_pixel_shift: 0
+
+cam1_K: [452.3407897949219, 0.0, 327.7257995605469, 0.0,
+          0.0, 452.3407897949219, 242.89108276367188, 0.0,
+          0.0, 0.0, 1.0, 0.0]
+
+############# Detection Parameters ############################
+camera_height: 0.92
+image_height: 480
+image_width: 640
+ground_angle: 6
+
+track_classes: ["garbage"]
+
+PubToPlatform: true
+
+# is save detection object
+DBSaveResult: false 
+
+# debug frequency of saving images
+save_frequency: 5
+
+# detection model path
+model_path: "model/RK3588/Yolov8_V1_20240410_01_SZ_5C_C_UC_L_W_P.rknn"
+
+###################### UseSolidClassifier #####################################################
+UseSolidClassifier: true
+SolidClassnum: 3
+SolidClassifierPath: "model/RK3588/MobileV3_V1_20231208_C3.rknn"
+
+# is use LiquidClassifer
+UseLiquidClassifier: false
+LiquidClassnum: 3
+LiquidClassifierPath: "model/RK3588/0912_liquid.rknn"
+
+# ObjectImageWidth and ObjectImageHeight threshold
+ObjectLengthThres: 30   # unit: cm
+ObjectWidthThres: 30  # unit: cm
+ObjectHeightThres: 0.04     # unit: m
+
+# Anti-Shake Maintain Num(1-3-5-7)
+AntiShakeMaintainNum: 3
+
+# if use HistoryGarbage
+HistoryGarbage: false
+
+# if use RobotMove
+RobotMove: true
+
+# if use Classfily
+UseClassfily: true
+
+# 1:CLEANABLE, 2:UNCLEANABLE, 3:LIQUID, 4:WIRE, 5:PAPER, 6:NOPROCESS, 7:UNKNOW
+# Correspondence between cleaning status and category order(peanut, melonseeds, cigarette, wire, liquid)
+#CleaningStatusOrder: [2, 2, 2, 3]
+CleaningStatusOrder: [1, 2, 3, 4, 5]
+
+#Ai AiAssistant Mode
+OpenAiAssistant: true

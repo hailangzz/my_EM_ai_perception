@@ -1,0 +1,14 @@
+module_name example 10
+0 fatal fatal0
+1 fatal fatal1
+
+16 error error16
+17 error error17
+
+24 warn warn24
+25 warn warn25
+
+32 info info32
+33 info info33
+34 info info34
+46 info info46

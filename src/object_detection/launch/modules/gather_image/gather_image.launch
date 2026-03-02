@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <node name="gather_image" pkg="gather_image" type="gather_image" output="screen">
+        <param name="use_sim_time" value="false" />
+    </node>
+</launch>

@@ -1,0 +1,54 @@
+################################################################################################
+################################################################################################
+###############          Pose Transition Parameters                 ############################
+################################################################################################
+################################################################################################
+
+cam1_K: [451.9159609892412, 0.0, 625.7890100478372,0,
+           0.0, 451.9734954644316, 368.7136035626996,0,
+           0.0, 0.0, 1.0,0.0]
+
+################################################################################################
+################################################################################################
+#############                 Detection Parameters                  ############################
+################################################################################################
+################################################################################################
+
+# is save detection object
+save_result: false
+
+# debug frequency of saving images
+save_frequency: 5
+
+# horizon carmera02
+model_path_camera02: "model/RK3588/Yolov6_V1_20240613_person_escalator_trafficcone_3C.rknn"
+
+# horizon carmera02
+model_path_camera02_seg: "model/RK3588/escalator_seg_20240313_V1_1C.rknn"
+
+# use person classifier on horizon carmera02
+UsePersonClassifier: false
+
+# horizon carmera02 person classifier
+model_path_person_classifier: "model/RK3588/PersonClassifier_20231215_V1_2C.rknn"
+
+# seg Distance Constrained(1.5m-490, 2.0m-455, 2.5m-435, 3.0m-425)
+ObstacleWorkDistance: 2.0
+
+# Escalator Seg call frequency
+SegClallFrequency: 5
+
+# Open Escalator function
+OpenEscalator: true
+
+# Open Trafficcone function
+OpenTrafficcone: true
+
+# Use distortion correction PointCloud
+UseDescrewCloud: false
+
+# Using tracking for frame Supply
+TrackFillingFrame: true
+
+# Config Start Obstacle Detect
+ConfigStartObstacleDetect: true

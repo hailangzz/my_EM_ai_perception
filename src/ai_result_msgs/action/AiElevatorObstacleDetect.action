@@ -1,0 +1,5 @@
+bool start                  # 是否开启AI电梯障碍物检测
+---
+bool is_blocked             # result如果is_blocked为true，则直接取消当前进梯，重试进梯（回到侯梯点、再到进梯点重呼梯）,为false，则正常进梯 
+---
+bool success                # feedback 状态

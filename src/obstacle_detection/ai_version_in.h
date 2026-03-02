@@ -1,0 +1,6 @@
+#ifndef AI_VERSION_H_IN
+#define AI_VERSION_H_IN
+
+#define AI_VERSION_MAJOR "@AI_VERSION_MAJOR@"
+#define AI_VERSION_MINOR "@AI_VERSION_MINOR@"
+#endif

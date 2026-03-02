@@ -1,0 +1,16 @@
+//
+// Created by pi-sz on 18-10-17.
+//
+
+#ifndef DRAGONFLY_COMMON_H
+#define DRAGONFLY_COMMON_H
+
+// YUV dataset
+#define DEFAULT_IMAGE_FULL_WIDTH 1280
+#define DEFAULT_IMAGE_FULL_HEIGHT 720
+
+// KITTI dataset
+//#define DEFAULT_IMAGE_FULL_WIDTH 1240
+//#define DEFAULT_IMAGE_FULL_HEIGHT 376
+
+#endif //DRAGONFLY_COMMON_H

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <node name="elevator_detection" pkg="elevator_detection" type="elevator_detection" respawn="true" output="screen">
+        <rosparam file="$(find elevator_detection)/config/ai_tf_config.yaml" command="load"/>
+    </node>
+</launch>
